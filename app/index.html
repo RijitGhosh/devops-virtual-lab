@@ -1,7 +1,89 @@
 <!DOCTYPE html>
 <html>
+<head>
+<title>DevOps CI/CD Virtual Lab</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family: Arial;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+background: linear-gradient(270deg,#0f2027,#203a43,#2c5364);
+background-size:600% 600%;
+animation:bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+.container{
+animation:fadeIn 3s ease;
+}
+
+h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+p{
+font-size:22px;
+}
+
+.tools{
+margin-top:30px;
+font-size:20px;
+}
+
+.tools span{
+padding:10px 20px;
+margin:10px;
+display:inline-block;
+border-radius:25px;
+background:white;
+color:#333;
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+</style>
+</head>
+
 <body>
-<h1>DevOps CI/CD Virtual Lab</h1>
-<p>Deployed using Git, Terraform, Ansible, Docker & Kubernetes</p>
+
+<div class="container">
+
+<h1>🚀 DevOps CI/CD Virtual Lab</h1>
+
+<p>Automated Deployment using Modern DevOps Tools</p>
+
+<div class="tools">
+<span>Git</span>
+<span>GitHub Actions</span>
+<span>Terraform</span>
+<span>Ansible</span>
+<span>Docker</span>
+<span>Kubernetes</span>
+</div>
+
+<p style="margin-top:40px">
+Developed by Rijit Ghosh
+</p>
+
+</div>
+
 </body>
 </html>
